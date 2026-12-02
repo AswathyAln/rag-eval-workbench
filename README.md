@@ -1,6 +1,6 @@
 # Grounded RAG & Hallucination Evaluation Workbench
 
-[![Streamlit App](https://rag-eval-workbench.streamlit.app/)](https://rag-eval-workbench.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://rag-eval-workbench.streamlit.app/)
 
 An end-to-end **Retrieval-Augmented Generation (RAG)** and **LLM-as-a-Judge** evaluation workbench built with Python, Streamlit, NumPy, and the Google Gemini API. Upload any PDF (or use the built-in policy document) to inspect semantic retrieval scores, verify source-cited answers, detect unsupported claims, and benchmark chunking configurations side by side.
 
