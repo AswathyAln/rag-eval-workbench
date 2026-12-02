@@ -1,6 +1,6 @@
 # Grounded RAG & Hallucination Evaluation Workbench
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-APP-URL.streamlit.app)
+[![Streamlit App](https://rag-eval-workbench.streamlit.app/)](https://rag-eval-workbench.streamlit.app/)
 
 An end-to-end **Retrieval-Augmented Generation (RAG)** and **LLM-as-a-Judge** evaluation workbench built with Python, Streamlit, NumPy, and the Google Gemini API. Upload any PDF (or use the built-in policy document) to inspect semantic retrieval scores, verify source-cited answers, detect unsupported claims, and benchmark chunking configurations side by side.
 
@@ -32,7 +32,7 @@ flowchart LR
 ## Run Locally
 
 ```bash
-git clone [https://github.com/YOUR-USERNAME/rag-eval-workbench.git](https://github.com/YOUR-USERNAME/rag-eval-workbench.git)
+git clone [https://github.com/AswathyAln/rag-eval-workbench.git](https://github.com/AswathyAln/rag-eval-workbench.git)
 cd rag-eval-workbench
 python -m venv .venv
 # Windows: .\.venv\Scripts\Activate.ps1 | Mac/Linux: source .venv/bin/activate
